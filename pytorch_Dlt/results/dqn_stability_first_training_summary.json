@@ -1,0 +1,11 @@
+{
+  "agent": "dqn_stability_first",
+  "timestamp": "2025-11-04T14:34:09.277374",
+  "num_episodes": 200,
+  "mean_reward": -397.5726623535156,
+  "median_reward": -374.8357849121094,
+  "std_reward": 234.55355834960938,
+  "var_reward": 55015.375,
+  "min_reward": -1337.591064453125,
+  "max_reward": 70.38502502441406
+}

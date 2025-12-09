@@ -1,0 +1,11 @@
+{
+  "agent": "dqn_fast_learning",
+  "timestamp": "2025-11-05T09:05:24.023313",
+  "num_episodes": 100,
+  "mean_reward": -182.4492950439453,
+  "median_reward": -150.76773071289062,
+  "std_reward": 121.2560043334961,
+  "var_reward": 14703.0185546875,
+  "min_reward": -569.2572631835938,
+  "max_reward": -29.089115142822266
+}

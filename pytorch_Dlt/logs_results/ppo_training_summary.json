@@ -1,0 +1,11 @@
+{
+  "agent": "ppo",
+  "timestamp": "2025-11-04T14:25:06.860222",
+  "num_episodes": 400,
+  "mean_reward": -23.51274871826172,
+  "median_reward": -33.432899475097656,
+  "std_reward": 131.3384246826172,
+  "var_reward": 17249.78125,
+  "min_reward": -468.4643249511719,
+  "max_reward": 262.1047058105469
+}
